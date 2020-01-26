@@ -29,7 +29,7 @@ Window lwjguiWindow = WindowManager.generateWindow(window);
 
 The previous function is only provided to ease migration, it is a one-time main-thread only function used to generate a window from a handle. This functions may be removed in the future.
 
-For any extra LWJGUI Window the `ManagedThread` class can be used. Check the [PopupWindowExample](https://github.com/orange451/LWJGUI/blob/master/src/test/java/lwjgui/PopupWindowExample.java) or [PopupWindowExampleExtends](https://github.com/orange451/LWJGUI/blob/master/src/main/java/lwjgui/PopupWindowExampleExtends.java) for information on how to use the class.
+For any extra LWJGUI Window the `ManagedThread` class can be used. Check the [PopupWindowExample](https://github.com/orange451/LWJGUI/blob/master/src/test/java/lwjgui/PopupWindowExample.java) or [PopupWindowExampleExtends](https://github.com/orange451/LWJGUI/blob/master/src/test/java/lwjgui/PopupWindowExampleExtends.java) for information on how to use the class.
 
 For any custom window where you want to use LWJGUI, the recommended way is to copy the source code of [ManagedThread](https://github.com/orange451/LWJGUI/blob/master/src/main/java/lwjgui/ManagedThread.java) and modify it for your needs.
 
