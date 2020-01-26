@@ -1,7 +1,6 @@
-(WIP, some links might not work)
-
 To provide better performance LWJGUI has switched to a per-thread window code base. This is a small guide that takes you through the changes required to work with this new system.
 
+### General changes
 Controls (Nodes) are not thread safe, they should be created and used in the same thread. `window.runLater()` or `window.submitTask()` can be used to run code in the window thread.
 
 ## LWJGUIApplication based
