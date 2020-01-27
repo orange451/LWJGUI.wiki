@@ -3,7 +3,8 @@ LWJGUI has its own CSS implementation. It lacks a LOT of features/functionality,
 Stylesheets can be added to any class that extends Node in LWJGUI. A Stylesheet that is set to a Node will affect it and all of its descendants. You can also set a local Style to a Node object. Local styles only affect that node and no one else. They work similarly to defining an inline style attribute in HTML.
 
 **Current Supported Attributes:**
-`width (px only)
+`
+width (px only)
 
 min-width (px only)
 
@@ -49,10 +50,12 @@ spacing (for vbox/hbox)
 
 font-size
 
-color`
+color
+`
 
 **Current Supported Transitions:**
-`border-left
+`
+border-left
 
 border-right
 
@@ -70,10 +73,12 @@ gap
 
 spacing
 
-color`
+color
+`
 
 Current Supported Pseudo Classes:
-`normal (default pseudo class, does not need to be specified)
+`
+normal (default pseudo class, does not need to be specified)
 
 hover (active when mouse is hovering)
 
@@ -83,5 +88,6 @@ select (active when node is selected [NOT STANDARD CSS])
 
 active (active when node is being clicked)
 
-disabled (active when node is disabled)`
+disabled (active when node is disabled)
+`
 
