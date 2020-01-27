@@ -4,6 +4,7 @@ Stylesheets can be added to any class that extends Node in LWJGUI. A Stylesheet 
 
 **Current Supported Attributes:**
 > width (px only)
+
 min-width (px only)
 max-width (px only)
 height (px only)
