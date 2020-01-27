@@ -3,55 +3,30 @@ LWJGUI has its own CSS implementation. It lacks a LOT of features/functionality,
 Stylesheets can be added to any class that extends Node in LWJGUI. A Stylesheet that is set to a Node will affect it and all of its descendants. You can also set a local Style to a Node object. Local styles only affect that node and no one else. They work similarly to defining an inline style attribute in HTML.
 
 **Current Supported Attributes:**
-`
-width (px only)
-
+> width (px only)
 min-width (px only)
-
 max-width (px only)
-
 height (px only)
-
 min-height (px only)
-
 max-height (px only)
-
 padding
-
 border-radius
-
 border-style (none/solid)
-
 border-left
-
 border-right
-
 border-top
-
 border-bottom
-
 border-width
-
 border-color
-
 background-color
-
 background-image
-
 box-shadow
-
 transition
-
 pointer-events (all/none)
-
 gap (for gridpane/flowpane)
-
 spacing (for vbox/hbox)
-
 font-size
-
 color
-`
 
 **Current Supported Transitions:**
 `
